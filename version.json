@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/JoinLoginRed/horas-extras-empacadora/releases/download/v1.9/HorasExtras-Empacadora-v1.9.apk",
-  "sha256": "c4bda29fca3b72b264841fd359ba7b1b8fa00c135afe928f4883f53e8322dc12",
-  "notes": "Actualizaciones automáticas conectadas con GitHub, modo oscuro AMOLED, salidas anticipadas y cambio de descanso semanal."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/JoinLoginRed/horas-extras-empacadora/releases/download/v2.0/HorasExtras-Empacadora-v2.0.apk",
+  "sha256": "25b3d010bb3d802ae925cf51c5d9bf554391d93a15ad9e078d72287967e35757",
+  "notes": "Nuevo tema visual Acoustic Studio (Champagne Gold + AMOLED) y tipografía Plus Jakarta Sans."
 }
