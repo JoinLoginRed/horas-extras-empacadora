@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/JoinLoginRed/horas-extras-empacadora/releases/download/v2.0/HorasExtras-Empacadora-v2.0.apk",
-  "sha256": "25b3d010bb3d802ae925cf51c5d9bf554391d93a15ad9e078d72287967e35757",
-  "notes": "Nuevo tema visual Acoustic Studio (Champagne Gold + AMOLED) y tipografía Plus Jakarta Sans."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/JoinLoginRed/horas-extras-empacadora/releases/download/v2.1/HorasExtras-Empacadora-v2.1.apk",
+  "sha256": "85f862dd0733e7f78c2693bffdd52c0dbc2abdb59c0a85e96bfd086cc6f9fc02",
+  "notes": "Solo se cuentan bloques completos de 30 minutos o horas completas como horas extras válidas."
 }
